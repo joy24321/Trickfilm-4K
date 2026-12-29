@@ -1,8 +1,8 @@
-# Trickfilm 4K
+# Trickfilm 4K 🎬
 
 Stop-Motion-App für den Browser. Bild für Bild aufnehmen, zoomen und als 4K-Video ohne Wasserzeichen exportieren. Für Android und Windows, ohne Installation.
 
-## Funktionen
+## Funktionen 😀
 
 - **Aufnahme** mit Webcam, Handykamera oder geladenen Fotos
 - **Export** als MP4 oder als ZIP mit allen Einzelbildern (JPG oder PNG), in Full HD, 2K oder 4K
@@ -14,7 +14,7 @@ Stop-Motion-App für den Browser. Bild für Bild aufnehmen, zoomen und als 4K-Vi
 - **Bearbeiten:** Bilder verschieben, verdoppeln, löschen, rückgängig machen
 - **Formate:** 16:9, 9:16 und 1:1, mit 4 bis 30 Bildern pro Sekunde
 
-## Starten
+## Starten 🚀
 
 Die App braucht keinen Build-Schritt. `index.html` und `mp4-muxer.js` müssen im selben Ordner liegen.
 
